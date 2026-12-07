@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Lista completa de senhas vazadas (~130 MB). Baixe à parte; veja o README.
+rockyou.txt
