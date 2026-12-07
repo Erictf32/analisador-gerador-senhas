@@ -96,16 +96,7 @@ Dependendo do sistema, pode ser necessário usar `python3` no lugar de `python`.
 
 ## Autores
 
-* Nome do integrante 1 ([usuario-github](https://github.com/usuario-github))
-* Nome do integrante 2
-* Nome do integrante 3
-
-## Demais anotações e referências
-
-- [Have I Been Pwned - Pwned Passwords](https://haveibeenpwned.com/Passwords): base pública de senhas vazadas, uma possível evolução do projeto.
-- [zxcvbn](https://github.com/dropbox/zxcvbn): biblioteca de estimativa de força de senhas usada na indústria.
-- [Documentação do módulo secrets](https://docs.python.org/3/library/secrets.html)
-- [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html): recomendações do NIST sobre senhas e autenticação.
+* Eric Saturnino Lopes
 
 ## Imagens/screenshots
 
