@@ -24,17 +24,16 @@ O projeto foi desenvolvido em **Python 3** e usa apenas módulos da biblioteca p
 Recursos externos:
 
 1. **rockyou.txt**: lista de senhas vazadas, disponível em [naive-hashcat](https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt) ou já incluída no Kali Linux em `/usr/share/wordlists/rockyou.txt`. Como o arquivo completo tem cerca de 130 MB, ele não está neste repositório; incluímos a `rockyou_exemplo.txt`, com cerca de 100 senhas comuns, para testes.
-2. O conceito de senhas por frases aleatórias foi inspirado no quadrinho [Password Strength, da xkcd](https://xkcd.com/936/).
 
 ## Passo a passo
 
-1. Estudamos os critérios que tornam uma senha forte ou fraca e o conceito de entropia.
-2. Implementamos o cálculo de entropia, a estimativa de tempo para quebrar a senha e a checagem na `rockyou.txt` (`analisador.py`).
-3. Implementamos o gerador de senhas usando o módulo `secrets`, garantindo que a senha gerada contenha todos os tipos de caractere escolhidos (`gerador.py`).
-4. Juntamos os dois módulos em um menu de terminal (`main.py`).
-5. Implementamos a detecção de padrões previsíveis e o cálculo da entropia efetiva, integrando-os à nota final da senha (`padroes.py`).
-6. Criamos uma interface gráfica com duas abas (Analisar e Gerar), com análise em tempo real e barra de força colorida (`gui.py`).
-7. Testamos a ferramenta com várias senhas e ajustamos a calibração das penalidades para reduzir falsos positivos.
+1. Estudei os critérios que tornam uma senha forte ou fraca e o conceito de entropia.
+2. Implementei o cálculo de entropia, a estimativa de tempo para quebrar a senha e a checagem na `rockyou.txt` (`analisador.py`).
+3. Implementei o gerador de senhas usando o módulo `secrets`, garantindo que a senha gerada contenha todos os tipos de caractere escolhidos (`gerador.py`).
+4. Juntei os dois módulos em um menu de terminal (`main.py`).
+5. Implementei a detecção de padrões previsíveis e o cálculo da entropia efetiva, integrando-os à nota final da senha (`padroes.py`).
+6. Criei uma interface gráfica com duas abas (Analisar e Gerar), com análise em tempo real e barra de força colorida (`gui.py`).
+7. Testei a ferramenta com várias senhas e ajustamos a calibração das penalidades para reduzir falsos positivos.
 
 ### Estrutura dos arquivos
 
